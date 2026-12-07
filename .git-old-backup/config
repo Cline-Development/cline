@@ -1,0 +1,16 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "org"]
+	url = https://github.com/Clien-Development/cline.git
+	fetch = +refs/heads/*:refs/remotes/org/*
+[remote "personal"]
+	url = https://github.com/livingyuji/cline.git
+	fetch = +refs/heads/*:refs/remotes/personal/*
+[branch "master"]
+	remote = personal
+	merge = refs/heads/master
