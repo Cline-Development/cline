@@ -1,4 +1,4 @@
-﻿// Developed by Cline Development
+// Developed by Cline Development
 // module : presence (owner-only)
 
 const { EmbedBuilder } = require('discord.js');
@@ -19,6 +19,7 @@ const errEmbed = (desc) =>
 module.exports = {
   name: 'presence',
   description: 'Manage Cline bot presence, activity types, status, and rotation',
+  category: 'presence',
   ownerOnly: true,
 
   async execute(message, args) {

@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+// Developed by Cosmin
 // paw — help engine.
 // `registry` holds the raw command data; CATEGORIES groups it into five
 // modules. The whole menu is ONE container. Home: banner, tagline, links,
@@ -23,6 +23,20 @@ const config = require('../settings');
 const emojis = require('../services/emojiMap');
 
 const registry = {
+  presence: {
+    title: 'Presence Commands',
+    commands: [
+      { name: 'presence',                            description: 'Show current bot presence, status, and rotation (owner only)' },
+      { name: 'presence playing <text>',             description: 'Set Playing activity (owner only)' },
+      { name: 'presence watching <text>',            description: 'Set Watching activity (owner only)' },
+      { name: 'presence listening <text>',           description: 'Set Listening activity (owner only)' },
+      { name: 'presence competing <text>',           description: 'Set Competing activity (owner only)' },
+      { name: 'presence custom <text|clear>',        description: 'Set or clear Custom Status (owner only)' },
+      { name: 'presence status <online|idle|dnd|invisible>', description: 'Set bot online status (owner only)' },
+      { name: 'presence reset',                      description: 'Reset presence to default (owner only)' },
+      { name: 'presence rotation <on|off|add|remove|list|interval>', description: 'Manage automatic presence rotation (owner only)' },
+    ],
+  },
   general: {
     title: 'General Commands',
     commands: [
