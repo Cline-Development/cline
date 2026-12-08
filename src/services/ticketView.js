@@ -96,7 +96,7 @@ function setupCard(panel, guild) {
 
 function panelPicker(panels, { note } = {}) {
   return ui.box()
-    .addTextDisplayComponents(ui.text(`### Ticket panels\n${ui.sub('Pick one to edit, or run `ticket setup <name>` for a new one.')}${note ? `\n${note}` : ''}`))
+    .addTextDisplayComponents(ui.text(`### Ticket panels\n${ui.sub('Pick one to edit, or run \`ticket setup <name>\` for a new one.')}${note ? `\n${note}` : ''}`))
     .addActionRowComponents(ui.row(ui.select(id('s', 'pick'), 'Choose a panel…',
       panels.slice(0, 25).map(p => ({ label: p.name, value: String(p.id), description: p.panelMessageId ? 'Published' : 'Not published yet' })))));
 }
@@ -154,7 +154,7 @@ function tabRows(tab, panel, guild) {
         editRow(P, 'Close message', msg(raw.closeMessage), 'closemsg'),
         editRow(P, 'Limit reached message', msg(raw.limitMessage), 'limitmsg'),
       ];
-    default: // overview
+    default:
       return [
         editRow(P, 'Panel & channels', [
           `Panel ${chan(guild, panel.panelChannelId) || '`not set`'} · Logs ${chan(guild, s.logChannelId) || '`not set`'}`,
@@ -202,7 +202,6 @@ function optionsCard(panel, guild) {
       ui.btn(id('a', 'tab', panel.id, 'overview'), 'Back'),
     ));
 }
-
 // the public panel
 
 /** Buttons or a dropdown, depending on the panel's types and layout. */
@@ -247,20 +246,71 @@ async function panelMessage(panel, guild) {
   const footer = paid && s.footer ? v(s.footer).slice(0, 200) : brandFooter();
   const base = { allowedMentions: { parse: [] }, ...(files.length ? { files } : {}) };
 
-  if (s.look === 'card') {
-    const row = s.containerName ? await require('./containerSend').findContainer(guild.id, s.containerName) : null;
-    const parts = row ? require('./containerRender').renderContainers(row, ctx) : null;
-    if (parts) return { ...base, components: [...parts, ui.text(ui.sub(footer)), ...rows], flags: V2 };
 
-    const card = ui.box().setAccentColor(store.hexToInt(s.color));
-    const head = `${s.author ? `-# ${v(s.author)}\n` : ''}### ${v(s.title)}\n${v(s.description)}`;
-    if (thumb) card.addSectionComponents(new SectionBuilder().addTextDisplayComponents(new TextDisplayBuilder().setContent(head)).setThumbnailAccessory(new ThumbnailBuilder().setURL(thumb)));
-    else card.addTextDisplayComponents(ui.text(head));
-    if (banner) card.addMediaGalleryComponents(new MediaGalleryBuilder().addItems(new MediaGalleryItemBuilder().setURL(banner)));
-    card.addTextDisplayComponents(ui.text(ui.sub(footer)));
-    for (const r of rows) card.addActionRowComponents(r);
-    return { ...base, components: [card], flags: V2 };
+if (s.look === 'card') {
+  const row = s.containerName
+    ? await require('./containerSend').findContainer(guild.id, s.containerName)
+    : null;
+
+  const parts = row
+    ? require('./containerRender').renderContainers(row, ctx)
+    : null;
+
+  if (parts) {
+    return {
+      ...base,
+      components: [...parts, ui.text(ui.sub(footer)), ...rows],
+      flags: V2
+    };
   }
+
+  const card = ui.box().setAccentColor(store.hexToInt(s.color));
+
+const title = v(s.title).trim();
+const description = v(s.description).trim();
+
+const head = [
+  s.author ? `-# ${v(s.author)}` : null,
+  title ? `### ${title.slice(0, 256)}` : '\u200B',
+  description || null
+].filter(Boolean).join('\n');
+
+  if (head) {
+    if (thumb) {
+      card.addSectionComponents(
+        new SectionBuilder()
+          .addTextDisplayComponents(
+            new TextDisplayBuilder().setContent(head)
+          )
+          .setThumbnailAccessory(
+            new ThumbnailBuilder().setURL(thumb)
+          )
+      );
+    } else {
+      card.addTextDisplayComponents(ui.text(head));
+    }
+  }
+
+  if (banner) {
+    card.addMediaGalleryComponents(
+      new MediaGalleryBuilder().addItems(
+        new MediaGalleryItemBuilder().setURL(banner)
+      )
+    );
+  }
+
+  card.addTextDisplayComponents(ui.text(ui.sub(footer)));
+
+  for (const r of rows) {
+    card.addActionRowComponents(r);
+  }
+
+  return {
+    ...base,
+    components: [card],
+    flags: V2
+  };
+}
 
   if (s.embedName) {
     const saved = await findEmbed(guild.id, s.embedName);
@@ -400,8 +450,7 @@ const MODALS = {
       return { patch: { deleteDelayMs: delay, maxOpen: max, autoPin: readChecked(i, 'pin'), claims: readChecked(i, 'claims'), pingStaff: readChecked(i, 'ping') } };
     },
   },
-
-  nameformat: {
+    nameformat: {
     title: 'Channel name format',
     build: (panel) => {
       const s = store.settingsOf(panel);
@@ -453,14 +502,15 @@ const MODALS = {
     },
   },
 
+  // UPDATED: Title and Description are optional.
   paneltext: {
     title: 'Panel text',
     build: async (panel, guild) => {
       const s = store.settingsOf(panel);
       const paid = await premium.isGuildPremium(guild.id);
       return [
-        label('Title', 'Variables work here', textInput('title', { value: s.title, max: 200 })),
-        label('Description', null, textInput('desc', { value: s.description, paragraph: true, max: 1800 })),
+        label('Title', 'Leave empty to hide the title', textInput('title', { value: s.title, max: 200, required: false })),
+        label('Description', 'Leave empty to hide the description', textInput('desc', { value: s.description, paragraph: true, max: 1800, required: false })),
         label('Colour', 'Hex, like 5865F2', textInput('color', { value: s.color, max: 7, required: false })),
         label('Author line', 'Optional small text above the title', textInput('author', { value: s.author, required: false, max: 100 })),
         ...(paid ? [label('Footer', 'Premium. Leave empty for the Cline footer', textInput('footer', { value: s.footer, required: false, max: 100 }))] : []),
@@ -469,7 +519,14 @@ const MODALS = {
     apply: async (i, panel, guild) => {
       const color = readText(i, 'color');
       if (color && !store.validHex(color)) return { error: 'Colour must be a hex code like 5865F2.' };
-      const patch = { title: readText(i, 'title') || 'Support', description: readText(i, 'desc'), color: (color || '5865F2').replace('#', ''), author: readText(i, 'author') || null };
+
+      const patch = {
+        title: readText(i, 'title') || null,
+        description: readText(i, 'desc') || null,
+        color: (color || '5865F2').replace('#', ''),
+        author: readText(i, 'author') || null,
+      };
+
       if (read(i, 'footer')) patch.footer = readText(i, 'footer') || null;
       return { patch, note: 'Panel text saved' };
     },
