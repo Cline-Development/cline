@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Renders the Halloween emoji art as 128x128 PNGs.
 // node tools/generate-halloween-emojis.js [outDir]      (default: ./tempassets)
 // Start the bot afterwards: emojiSync uploads every PNG as an application emoji and

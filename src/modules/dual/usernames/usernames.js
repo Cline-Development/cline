@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,usernames  ·  /usernames
 // <name>   what the bot can tell about a username        (captcha first)
 // list     released usernames the bot has seen

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · bump reminder: watches DISBOARD bumps and brings saved reminders back after a restart (see services/bumpReminder.js).
 
 const bump = require('../services/bumpReminder');

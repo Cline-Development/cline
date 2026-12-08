@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const { ContainerBuilder } = require('discord.js');
 const ui = require('../../../services/ui');

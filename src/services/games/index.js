@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · two player mini games for /play. They work in DMs, on a user install and in servers.
 // Buttons carry `gm:<gameId>:<action>[:arg]`. A game lives in memory and ends after 5 idle minutes.
 // Games: tictactoe, connect4, rps (best of 3), quickdraw, trivia. Without an opponent the bot plays (trivia is solo).

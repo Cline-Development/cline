@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Family — canvas cards (@napi-rs/canvas). Every function returns a PNG Buffer.
 // pairCard (proposal / married / adopted / relationship) · profileCard · treeCard
 // Look: quiet charcoal panels with dusty rose and sand accents, Gloock serif headlines, Outfit for UI text,

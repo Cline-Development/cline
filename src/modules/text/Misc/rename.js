@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — ,rename is a shortcut for `ticket rename` (works inside ticket channels).
 
 module.exports = {

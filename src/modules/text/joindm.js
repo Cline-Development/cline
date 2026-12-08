@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,joindm — the DM every new member gets
 // joindm setup               the configuration panel
 // joindm enable|disable

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,snapchat  ·  /snapchat   (data from SocialCrawl)
 
 const sc = require('../../../services/socialcrawl');

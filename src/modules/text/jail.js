@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — jail
 // jail setup                     create / manage the jailed role and jail channel
 // jail @user [time] [reason]     jail someone (e.g. jail @user 1h spamming)

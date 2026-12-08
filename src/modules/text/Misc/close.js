@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — ,close is a shortcut for `ticket close` (works inside ticket channels).
 
 module.exports = {

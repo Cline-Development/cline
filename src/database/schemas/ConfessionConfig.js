@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Confessions: per-server settings.
 
 const { DataTypes } = require('sequelize');

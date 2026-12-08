@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · routes the buttons of /play games (custom ids start with "gm:").
 
 function init(client) {

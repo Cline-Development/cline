@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,linkedin  ·  /linkedin   (data from SocialCrawl)
 // LinkedIn lookups cost 5 credits each, so they are kept to the useful few.
 

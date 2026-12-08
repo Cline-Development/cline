@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const Giveaway = require('../../../../database/schemas/Giveaway');
 const ui = require('../../../../services/giveawayUI');

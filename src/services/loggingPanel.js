@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — logging setup. One container, every log type in it, a Set button per type.
 // The button opens a small form with the channel picker inside, so setup is one tap + one pick.
 

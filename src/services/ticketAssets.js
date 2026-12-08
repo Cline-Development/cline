@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — ticket panel images. A member uploads a picture in a modal; it is stored here and sent as an
 // attachment of the panel message itself, so it never expires like a plain Discord link would.
 

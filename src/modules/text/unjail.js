@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — unjail @user  (same as: jail release @user)
 
 module.exports = {

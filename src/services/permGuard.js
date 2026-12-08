@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · permission guard. Powerful permissions (Administrator, Manage Server/Roles/Channels/Webhooks,
 // Ban/Kick) may only sit on roles you have approved. Anything else is put back, WHOEVER makes the change,
 // the server owner included, unless the guard is paused or Strict mode is off.

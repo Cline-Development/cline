@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // @file mediaDb.js
 
 const { pool, getOne, getAll, run } = require('./pg');

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Welcome / farewell / boost messages (one row per kind per server)
 
 const { DataTypes } = require('sequelize');

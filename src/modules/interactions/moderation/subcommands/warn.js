@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // /moderation warn — same rules as the prefix command
 
 const { PermissionFlagsBits } = require('discord.js');

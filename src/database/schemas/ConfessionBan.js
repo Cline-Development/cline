@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Confessions: people who may no longer confess in a server.
 
 const { DataTypes } = require('sequelize');

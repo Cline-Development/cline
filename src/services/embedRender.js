@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Turns a saved embed (JSON) into a sendable Discord message.
 
 const {

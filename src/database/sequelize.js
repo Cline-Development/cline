@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const { Sequelize } = require('sequelize');
 const config = require('../settings/index.js');

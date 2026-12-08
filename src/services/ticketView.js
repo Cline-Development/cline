@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — ticket UI.
 // setupCard      the one-screen basics: panel channel, support role(s), category
 // advancedCard   tabbed editor (Overview · Appearance · Access · Automation · Messages)

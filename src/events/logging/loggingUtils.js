@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const { AuditLogEvent } = require('discord.js');
 const { LoggingConfig } = require('../../database/schemas');

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — per-server accent colour.
 // Every container/embed in the bot uses the neutral grey 0x2B2D31 as its
 // "no colour" accent. A server can pick its own accent; this module swaps the

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const config = require('../settings');
 const emojis = require('../services/emojiMap');

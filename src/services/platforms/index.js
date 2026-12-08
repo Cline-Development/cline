@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · platform commands, prefix only: minecraft, steam, kick, roblox, chess, lichess, bluesky, pokemon, anime, manga,
 // npm, pypi, docker, epic, ghuser. Free public APIs, no keys. modules/text/platforms/<name>.js calls build('<name>').
 

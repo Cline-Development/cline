@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · the `level setup` panel and the level-up embed editor.
 // panel()    the container: status, where to announce, message style (Normal Message / Embed / Container)
 // editor()   a live-preview embed with buttons that open modals for every part of it

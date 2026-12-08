@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — voicemaster (vm)
 // Private voice rooms: join the trigger channel and the room is yours.
 // /voicemaster setup    pick three channels, or let the bot build everything

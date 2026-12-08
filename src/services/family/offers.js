@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Family — marriage proposals and adoption offers (Accept / Decline / Withdraw buttons).
 
 const engine = require('./engine');

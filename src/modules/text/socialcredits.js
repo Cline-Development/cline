@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,socialcredits (owner) — how many SocialCrawl lookups are left. The balance check itself is free.
 
 const config = require('../../settings');

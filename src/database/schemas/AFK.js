@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // @namespace: database/models/AFK.js
 // @type: Database Model
 // @assistant chaa & graa

@@ -1,4 +1,4 @@
-// Developed by Cline Development
+﻿// Developed by Cline Development
 // module : presence (owner-only)
 
 const { EmbedBuilder } = require('discord.js');

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Twitch live notifications: one row per (server, streamer).
 
 const { DataTypes } = require('sequelize');

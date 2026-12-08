@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Turns a saved container message (JSON) into sendable Components V2.
 // Data shape (stored in custom_containers.data):
 // { containers: [ { color: int|null, spoiler: bool, blocks: [ block, ... ] }, ... ] }

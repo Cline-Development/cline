@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · layout pieces shared by the canvas cards. Plain on purpose: flat background, one sans font,
 // no frames, arrows, diamonds or divider lines.
 

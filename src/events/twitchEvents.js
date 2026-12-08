@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · Twitch live alerts. Every 2 minutes: ask Twitch which saved streamers are live, post once per stream.
 
 const { PermissionFlagsBits, MessageFlags, Events, MediaGalleryBuilder, MediaGalleryItemBuilder } = require('discord.js');

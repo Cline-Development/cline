@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Family — Discord-facing helpers: a tiny context wrapper (slash + prefix behave the same),
 // containers, image panels, ephemeral notices and the confirm / offer plumbing.
 

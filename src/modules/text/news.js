@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const { openNews } = require('../../services/newsBrowser');
 const { NEWS_TOPICS, searchNews } = require('../../services/newsFeeds');

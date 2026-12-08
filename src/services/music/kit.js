@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · music · command kit
 // One definition per command drives BOTH the slash command and the prefix command
 // (paw's "dual" modules), plus the shared checks every music command repeats:

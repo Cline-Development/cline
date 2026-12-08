@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · icon lookup. icon('verified') gives the custom emoji from services/emojiMap when one is set,
 // otherwise the plain-text fallback from services/emojiMap.js (empty for decorative icons).
 

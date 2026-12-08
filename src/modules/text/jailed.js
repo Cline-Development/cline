@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — jailed: who is in jail right now (paged)
 
 const { MessageFlags } = require('discord.js');

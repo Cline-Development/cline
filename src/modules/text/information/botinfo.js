@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const os = require('os');
 const { MessageFlags } = require('discord.js');

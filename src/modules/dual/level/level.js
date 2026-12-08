@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · levels. Members earn XP by chatting and in voice, climb levels and unlock roles.
 // level [rank] [user] · top · info · setup · addreward <level> <role> · removereward <level|role>
 // ignore <#channel|@role> · boost <#channel|@role> <x> · set <user> level|xp <n> · reset [user] · sync · test

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · music · remove
 
 const { command } = require('../../../services/music/kit');

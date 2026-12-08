@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Counter channels: voice channels whose name shows a live number.
 
 const { DataTypes } = require('sequelize');

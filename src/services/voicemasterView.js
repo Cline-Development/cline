@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // module : voicemasterView
 // paw — voicemaster views.
 // Every card here is built from the shared UI kit (services/ui.js), so it matches the

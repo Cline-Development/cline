@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const { note, panel, COLOR } = require('../../../../services/family/views');
 

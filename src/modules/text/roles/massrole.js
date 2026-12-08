@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — massrole (mr): give or take a role from humans / bots / everyone. Prefix only.
 // massrole humans @role      massrole remove bots @role
 

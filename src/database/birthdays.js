@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · birthdays. A member sets their birthday once and it works in every server that turned birthdays on.
 
 const { pool, getOne, getAll, run } = require('./pg');

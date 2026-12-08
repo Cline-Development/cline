@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · economy chat drops. In servers that turned drops on, a purse now and then lands in a busy channel.
 // The first person to press Claim keeps it. Rare by design: at most one every 20 minutes per server.
 

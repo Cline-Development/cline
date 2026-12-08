@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Saved custom embeds (one row per embed per server)
 
 const { DataTypes } = require('sequelize');

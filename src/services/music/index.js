@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · music
 // require('./services/music').init(client)   // before login
 // require('./services/music').start(client)  // once the client is ready

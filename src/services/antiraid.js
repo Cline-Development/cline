@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · antiraid. Watches joins; when too many arrive too fast the server goes into raid mode:
 // · everyone who joined in the burst gets the response (kick / ban / timeout)
 // · everyone who joins while it lasts gets it too

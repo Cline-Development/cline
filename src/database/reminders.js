@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // @file reminders.js
 
 const { pool, getAll, run } = require('./pg');

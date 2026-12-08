@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · member profile card settings (tagline, bio, location, theme ...) plus the uploaded banner picture.
 
 const { pool, getOne, run } = require('./pg');

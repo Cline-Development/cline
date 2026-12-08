@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · network lookups for the `ip` and `domain` commands.
 // Free public sources only: RDAP (registries), Cloudflare DNS-over-HTTPS, ipwho.is, crt.sh, BGPView.
 // Optional: ABUSEIPDB_KEY for real abuse scores.

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — roleicon (ri): set or clear a role's icon. Prefix only.
 
 const ui = require('../../../services/ui');

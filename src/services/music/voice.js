@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · music · voice state handling: bot kicked/disconnected, and leaving an empty channel
 
 const E = require('./emojis');

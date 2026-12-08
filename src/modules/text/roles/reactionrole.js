@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — reactionrole (rr): reaction roles on any message. Prefix only.
 // rr add <message link | id> <@role> <emoji>
 // rr remove <message link | id> <emoji | @role>

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · Last.fm API (https://www.last.fm/api). Free key; the secret is only used to sign `login` and love/unlove.
 
 const crypto = require('crypto');

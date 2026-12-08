@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,permguard — keep powerful permissions where you approved them
 // permguard                 the panel
 // permguard on|off

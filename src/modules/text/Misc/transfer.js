@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — ,transfer is a shortcut for `ticket transfer` (works inside ticket channels).
 
 module.exports = {

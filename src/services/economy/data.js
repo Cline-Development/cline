@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · economy numbers and catalogues. Everything that balances the economy lives here, change it in one place.
 
 const MIN = 60000, HOUR = 3600000, DAY = 86400000;

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // module : container
 // /container — build, save, edit, send and delete container messages (slash only).
 // Saved containers can be used in welcome and farewell messages as {container:name}.

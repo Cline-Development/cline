@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — the bot's universal name style.
 // Every server shows my name in Cherry Bomb with a pink → lavender gradient (the colours of my avatar).
 // Premium servers can change it with /customize. Servers that never chose one get this default, applied once:

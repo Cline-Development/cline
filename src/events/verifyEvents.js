@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · verification + join DM events.
 // join    Unverified role + captcha ping, then the join DM
 // leave   forget a pending member

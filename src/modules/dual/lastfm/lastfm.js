@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,lastfm  ·  /lastfm   (aliases: fm, lf, wk, whoknows, wkt, wka)
 // fm [user]                       what you are playing (or last played), with your plays
 // recent · topartists · toptracks · topalbums [period] [user]

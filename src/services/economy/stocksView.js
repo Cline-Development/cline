@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · stocks cards (Components V2): the market list with pages, and one stock's detail.
 // Pure views: no database, no commands. services/economy/commands.js decides what to show.
 

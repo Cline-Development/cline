@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · antiraid, lockdown and permission guard events.
 
 const { Events } = require('discord.js');

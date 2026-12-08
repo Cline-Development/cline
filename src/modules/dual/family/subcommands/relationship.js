@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const engine = require('../../../../services/family/engine');
 const cards = require('../../../../services/family/cards');

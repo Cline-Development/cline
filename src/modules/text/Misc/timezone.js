@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — timezone: save yours, see anyone's local time.
 // timezone · timezone @user · timezone set <zone> · timezone clear · timezone tokyo (just looks, saves nothing)
 

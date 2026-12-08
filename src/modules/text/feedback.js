@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,feedback  setup · panel · stats · config · reset   (also /feedback)
 
 const F = require('../../services/feedback');

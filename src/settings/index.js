@@ -1,4 +1,4 @@
-// Developed by LivingYuji
+﻿// Developed by LivingYuji
 // Central runtime settings. Every secret / key is read from the environment
 // (see `.env.example`). Nothing sensitive is hardcoded in the source tree.
 

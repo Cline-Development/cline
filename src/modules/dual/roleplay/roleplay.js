@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — roleplay (hybrid). GIFs come from github.com/itsfizys/gifcdn.
 // slash   /roleplay love hug user:@someone      (groups: love · mood · fun)
 // prefix  ,hug @user   ,wave   ,roleplay kiss @user   ,rp love pat <id>

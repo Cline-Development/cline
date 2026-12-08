@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // @file containerBuilderHandler.js
 // Interaction handler for the /container builder and for buttons on sent containers.
 // cnb:<action>:<containerId>      builder (dropdowns, buttons, modals)

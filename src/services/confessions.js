@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · confessions.
 // /confess sends an anonymous post to the confession channel, numbered, with up and down vote buttons.
 // With a review channel set, every confession waits there for a moderator to approve or deny it first.

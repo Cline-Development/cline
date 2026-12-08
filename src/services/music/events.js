@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // trackStart -> now playing message + buttons, queueEnd -> autoplay, cleanup on destroy.
 
 const { ContainerBuilder, TextDisplayBuilder, MessageFlags, ComponentType } = require('discord.js');

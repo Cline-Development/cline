@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Confessions: one up or down vote per person per confession.
 
 const { DataTypes } = require('sequelize');

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,ai <prompt|imagine|tts|analyse|translate|summarize|enable|disable|clear>  ·  /ai
 
 const { SlashCommandBuilder, MessageFlags } = require('discord.js');

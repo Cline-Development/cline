@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,twitter  ·  /twitter   (data from SocialCrawl; X)
 
 const sc = require('../../../services/socialcrawl');

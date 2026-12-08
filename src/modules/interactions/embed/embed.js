@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // /embed — create, edit, send and delete custom embeds (slash only)
 
 const {

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — autorole (ar): roles given to new humans / bots. Prefix only.
 // ar humans <@role>        toggle      ar humans add|remove <@role>
 // ar bots <@role>          toggle      ar list      ar reset

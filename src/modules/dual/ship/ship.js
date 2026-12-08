@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — ship (hybrid). Sends only the card image.
 // ,ship                → you + a random member
 // ,ship @a             → @a + you (user2 only in slash → you + them)

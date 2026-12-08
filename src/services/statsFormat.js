@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · how counts are shown to people: 2.4K servers, 130K users, 480 commands.
 // The console keeps the exact numbers.
 

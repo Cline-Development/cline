@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · storage for the per-server economy.
 // Tables: eco_guild (settings), eco_user (wallet, bank, job, streak), eco_cd (cooldowns and timed flags),
 // eco_inv (items people own), eco_shop (items admins added, premium servers), eco_invest (market holdings).

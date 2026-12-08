@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · vanity invite checks and the watcher that tells people when a code frees up.
 // Uses Discord's public invite lookup, so no login and no user token are involved.
 

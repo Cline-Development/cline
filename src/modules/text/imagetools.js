@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,image <effect> — change a picture
 // image                       the list of effects
 // image grayscale             effect on the attached image, the image you replied to, a mentioned member's avatar, or yours

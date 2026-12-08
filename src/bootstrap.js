@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const { Client, GatewayIntentBits, Partials, Collection, REST, Routes } = require('discord.js');
 require('./services/noAccent');          // containers stay clean: no accent colour

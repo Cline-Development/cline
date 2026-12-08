@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const ui = require('../../../services/ui');
 const afk = require('../../../services/afkTools');

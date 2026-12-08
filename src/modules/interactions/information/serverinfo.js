@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const { SlashCommandBuilder } = require('discord.js');
 const { sendServerInfo } = require('../../../services/infoEmbeds');

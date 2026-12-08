@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — family system (hybrid).
 // slash   /family marry|divorce|adopt|disown|runaway|profile|tree|relationship|proposals|adoptions|leave
 // prefix  ,family marry @user   ,fam tree   ,marry @user   ,adopt @user   ,divorce …

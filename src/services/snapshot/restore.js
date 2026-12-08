@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Snapshot — rebuild a server from captured data. Destructive: channels, roles and emojis are replaced.
 
 const { ChannelType, PermissionFlagsBits } = require('discord.js');

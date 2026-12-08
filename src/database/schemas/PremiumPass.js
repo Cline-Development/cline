@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Premium passes that are not a whole server plan.
 // kind 'user'      → perks that follow a person (family size, economy bonus, ...)
 // kind 'branding'  → the per-server bot profile (avatar, banner, bio) for one server

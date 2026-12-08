@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · music · 24/7 mode + voice channel status
 // 24/7      the bot stays in one voice channel: no leaving when alone, `stop` / `disconnect` keep it there,
 // it rejoins after a restart, a kick or a move.

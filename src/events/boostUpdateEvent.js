@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — sends the boost message when someone starts boosting (their premium date appears).
 // Extra boosts from the same person are caught by boostMessageEvent.js.
 

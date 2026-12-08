@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Premium — three separate plans.
 // Server premium    everything extra for one server, branding included. Its owner also gets the user perks.
 // User premium      perks that follow a person: family size, economy bonus, captcha skip, snapshot slots.

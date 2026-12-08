@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — buttonrole (br): self-assign role panels built from buttons. Prefix only.
 // br create [#channel] [title]
 // br add <message link | id> <@role> <emoji> [label]

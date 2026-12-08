@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,ip  ·  /ip
 // lookup <ip|host>   location, network and timezone      whois <ip>   registry record (RDAP)
 // abuse <ip>         abuse contact and reports            asn <ip|AS123>   network owner

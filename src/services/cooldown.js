@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const DEFAULT_COOLDOWN_MS = 3000;
 

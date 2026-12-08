@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // module : autoroleEvent
 // paw — hands out the configured autoroles when someone joins.
 

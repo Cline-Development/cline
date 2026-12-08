@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,youtube  ·  /youtube
 // <query> / search     search videos (free, no credits)
 // channel <@handle>    channel card

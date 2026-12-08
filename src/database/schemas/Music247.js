@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Music — 24/7 mode: the voice channel the bot should stay in, per server.
 
 const { DataTypes } = require('sequelize');

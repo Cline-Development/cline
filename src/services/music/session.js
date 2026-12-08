@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · music · get-or-create the guild player
 
 const { PermissionFlagsBits } = require('discord.js');

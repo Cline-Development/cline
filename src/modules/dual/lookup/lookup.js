@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · ,lookup  ·  /lookup   browse released usernames and vanity codes (captcha first)
 
 const { SlashCommandBuilder } = require('discord.js');

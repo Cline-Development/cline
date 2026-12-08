@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · music · UI
 // containers, status lines, now playing controls and the queue pages
 

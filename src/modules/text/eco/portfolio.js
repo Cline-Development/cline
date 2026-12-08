@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · economy: portfolio
 
 module.exports = require('../../../services/economy/commands').build('portfolio');

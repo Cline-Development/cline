@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — proof images for moderation commands (optional, up to 3).
 // Prefix:  ,ban @user spamming   + attach up to 3 images to the same message
 // Slash:   /moderation ban user:@x proof:<image> proof2:<image> proof3:<image>

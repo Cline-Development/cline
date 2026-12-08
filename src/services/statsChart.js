@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · server + member analytics cards.
 // Dark rounded panels, Outfit type, cream numbers on black chips, a smooth line chart and a
 // "Powered by" footer with the bot's avatar. Everything is drawn on a 1200-wide grid and scaled down.

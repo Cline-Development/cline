@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // @file AutomodConfig.js
 
 const { DataTypes } = require('sequelize');

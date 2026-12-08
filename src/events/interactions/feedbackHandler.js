@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · feedback buttons, selects and forms. Logic lives in services/feedback.js.
 // fb_rate_1…5 · open_feedback_modal      open the review form
 // fb_modal_N · feedback_modal             the form was sent

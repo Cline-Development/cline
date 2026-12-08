@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — news sources. Every fetcher returns the same shape:
 // { title, summary, url, source, image, date }
 

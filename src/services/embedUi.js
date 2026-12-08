@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Builder screens for /embed.
 // Every screen is one message: a short header, the live preview embed and the controls.
 // `embed create` and `embed edit all` post it in the channel for good; confirmations are private.

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · verification interactions.
 // verify:go | enter | new | modal      members solving the captcha (public)
 // vfy:<action>                         the setup panel (Manage Server)

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const { Events } = require('discord.js');
 const autopostDb = require('../database/autopost');

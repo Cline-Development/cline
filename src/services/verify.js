@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · captcha verification.
 // New members get the "Unverified" role (hidden from every channel but the verify channel), are pinged in
 // the verify channel and solve a captcha in a modal. Passing removes the role.

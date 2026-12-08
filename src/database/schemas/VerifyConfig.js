@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Captcha verification — per-server setup.
 
 const { DataTypes } = require('sequelize');

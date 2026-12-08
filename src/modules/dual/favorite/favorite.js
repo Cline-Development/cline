@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · music · favorite
 
 const { SlashCommandBuilder } = require('discord.js');

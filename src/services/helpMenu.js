@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — help engine.
 // `registry` holds the raw command data; CATEGORIES groups it into five
 // modules. The whole menu is ONE container. Home: banner, tagline, links,

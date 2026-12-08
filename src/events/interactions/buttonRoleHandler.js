@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — handles clicks on button role panels (custom id `hbr:<roleId>`).
 
 const { MessageFlags } = require('discord.js');

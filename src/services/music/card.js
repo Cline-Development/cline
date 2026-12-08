@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · music · now playing card
 // A 1100x420 "aurora + vinyl" card:
 // - the artwork is blurred into a soft aurora background and its colours tint

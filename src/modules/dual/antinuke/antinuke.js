@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — /antinuke. Opens the control panel; `on` / `off` flip it without opening it.
 
 const { SlashCommandBuilder } = require('discord.js');

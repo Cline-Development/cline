@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · /feedback  setup · panel · stats · config · reset
 
 const { SlashCommandBuilder } = require('discord.js');

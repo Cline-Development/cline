@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Shared canvas helpers for the card images (fonts, text, shapes, seeded random).
 
 const path = require('path');

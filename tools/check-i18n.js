@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // npm run check:i18n — every locale must have exactly the keys of en.json,
 // the same {placeholders}, and slash descriptions must fit Discord's 100-char limit.
 

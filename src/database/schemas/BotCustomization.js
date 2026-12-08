@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — per-server bot customisation (accent colour, bio, name style, …)
 
 const { DataTypes } = require('sequelize');

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 
 const { ContainerBuilder, TextDisplayBuilder, MessageFlags } = require('discord.js');
 

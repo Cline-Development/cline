@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // Interaction handler for the /embed builder and for buttons on sent embeds.
 // emb:<action>:<embedId>      builder (dropdowns, buttons, modals)
 // embtn:<embedId>:<buttonId>  a button on a sent embed

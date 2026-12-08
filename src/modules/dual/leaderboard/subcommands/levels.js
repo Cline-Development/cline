@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · leaderboard levels: the XP leaderboard (same view as `level top`).
 
 module.exports = {

@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw · records names the bot sees being released, for the lookup panel.
 // - a member changes their username  → the old username is released
 // - a server changes or loses its vanity code → the old code is released

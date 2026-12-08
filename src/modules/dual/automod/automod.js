@@ -1,4 +1,4 @@
-﻿// Developed by LivingYuji
+﻿﻿// Developed by LivingYuji
 // paw — /automod. Opens the control panel; `on` / `off` flip it without opening it.
 
 const { SlashCommandBuilder, PermissionFlagsBits } = require('discord.js');
