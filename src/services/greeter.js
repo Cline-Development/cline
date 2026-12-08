@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — greetings: welcome, farewell and boost messages share one engine.
 // panel      the configuration card (`welcome`, `farewell`, `boost` commands)
 // compose    text + {embed:name} / {container:name} -> a sendable payload

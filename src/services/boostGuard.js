@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // A first boost raises two events (member update + system message); this lets only one through.
 
 const recent = new Map();

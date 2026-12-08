@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · ,vanity  ·  /vanity
 // <code>            is a vanity invite code in use?     (captcha first)
 // list              released vanity codes the bot has seen

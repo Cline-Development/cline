@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — /settings
 // Your own settings, shared by every server: language, Last.fm, help style, time zone, birthday,
 // privacy, AFK behaviour and reminders. Each page lists the settings with a button next to them.

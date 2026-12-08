@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Family — shared Profile / Family tree viewer: one public message, two pages, nav buttons.
 
 const engine = require('./engine');

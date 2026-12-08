@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · /game: two player mini games. Works in DMs, on a user install and in servers.
 
 const { SlashCommandBuilder } = require('discord.js');

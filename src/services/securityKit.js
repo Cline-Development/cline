@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · shared helpers for antiraid, lockdown and the permission guard.
 
 const D = require('discord.js');

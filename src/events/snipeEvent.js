@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const { snipeData, editSnipeData } = require('../modules/interactions/general/general');
 const { UserSettings } = require('../database/schemas');

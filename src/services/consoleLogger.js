@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — startup console. Truecolor gradients, a shaded wordmark, aligned log
 // lines with a running clock, and a closing "online" panel. Everything also
 // goes to logs/bot.log as plain text. Colour switches off by itself when the

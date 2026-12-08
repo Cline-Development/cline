@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // @file buttonRolePanel.js
 // paw — button role panel: build / read / save. State lives in the message
 // itself (button custom ids are `hbr:<roleId>`), so no database is needed.

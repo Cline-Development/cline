@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · container accents. Components V2 containers stay clean (no stripe) except for:
 // · events: success, warning and error, in soft pastel colours
 // · a few containers on purpose in white (like "added to queue")

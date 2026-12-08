@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · platform: docker (prefix only)
 
 module.exports = require('../../../services/platforms').build('docker');

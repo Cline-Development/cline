@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · ,antiraid — stop join floods
 // antiraid               the panel
 // antiraid on|off

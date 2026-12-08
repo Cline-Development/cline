@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // module : AutoRole
 // paw — roles given automatically to new humans / bots
 

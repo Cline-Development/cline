@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · ,twitch  ·  /twitch   (official Twitch Helix API)
 // user <name>          profile card
 // live <name>          is the streamer live? title, game, viewers

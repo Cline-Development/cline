@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · shared pieces for the gaming and developer platform commands (prefix only).
 // makePlatform({ name, aliases, description, subs, fallback }) → a prefix command with sub-commands
 // card({...}) → the same clean container for every platform

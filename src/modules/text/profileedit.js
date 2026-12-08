@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · profileedit: opens the profile editor (same as `profile edit`).
 
 module.exports = {

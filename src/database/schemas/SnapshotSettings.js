@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Snapshot — per-server switch: may admins use snapshots too (default: owner only).
 
 const { DataTypes } = require('sequelize');

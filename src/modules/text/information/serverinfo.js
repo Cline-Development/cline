@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const { sendServerInfo } = require('../../../services/infoEmbeds');
 const ui = require('../../../services/ui');

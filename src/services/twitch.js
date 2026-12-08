@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · Twitch Helix (official API). Free; needs a Client ID and Secret from dev.twitch.tv/console.
 // Everything here works with an app access token, so no one has to log in.
 

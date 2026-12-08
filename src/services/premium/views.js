@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Premium — Components V2 containers. Small `-#` lines, **bold** labels, `>` blocks and `-` lists.
 // The icons are custom emojis from services/emojiMap (premium, premium_server, premium_user, premium_branding);
 // while those are not filled in the cards simply show no icon.

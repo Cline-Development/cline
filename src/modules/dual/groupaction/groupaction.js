@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — group actions (hybrid). One GIF, several people.
 // slash   /groupaction hug user:@a user2:@b user3:@c   (up to 5 people)
 // prefix  ,groupaction hug @a @b @c      ,group wave @a @b

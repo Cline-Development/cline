@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — ,transcript is a shortcut for `ticket transcript` (works inside ticket channels).
 
 module.exports = {

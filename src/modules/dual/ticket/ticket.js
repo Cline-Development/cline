@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — ticket
 // Setup (Manage Server)
 // ticket setup [name]      one-screen setup, with an Advanced editor for everything else

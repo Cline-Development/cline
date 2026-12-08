@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · audit log lookups.
 // Discord writes an audit entry a moment AFTER the gateway event arrives, so one immediate fetch usually
 // finds nothing. This retries a few times before giving up.

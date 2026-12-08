@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · image effects. All drawn locally with @napi-rs/canvas, no keys needed (background removal aside).
 // run(name, canvas, arg) → a new canvas.
 

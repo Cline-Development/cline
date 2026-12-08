@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Channels where the bot reports what it does. Leave a value empty to skip that log.
 // Set them in .env, the values are channel IDs.
 

@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // @file voicemasterHandler.js
 // paw — voicemaster interactions (panel, dashboard, setup).
 // Returns true when it handled the interaction (see events/interactionCreate.js).

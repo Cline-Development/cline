@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Captcha verification — members who joined and have not passed yet.
 
 const { DataTypes } = require('sequelize');

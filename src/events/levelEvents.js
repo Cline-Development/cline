@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · levels: XP for messages and voice time, and giving reward roles back to members who return.
 
 const { Events } = require('discord.js');

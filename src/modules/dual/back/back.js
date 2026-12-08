@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · music · back
 
 const { command } = require('../../../services/music/kit');

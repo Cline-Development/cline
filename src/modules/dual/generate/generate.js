@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — generate discord <thing>. Fake Discord screenshots, drawn locally (no AI).
 // Slash:  /generate discord message text:hi badges:nitro,staff tag:PAW
 // Prefix: ,generate discord message hi there --badges nitro,staff --tag PAW

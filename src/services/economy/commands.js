@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · economy commands. Prefix only. modules/text/eco/<name>.js each call build('<name>').
 // Look: classic embeds, "**name did X** ♡" then a quoted result and a small balance line.
 

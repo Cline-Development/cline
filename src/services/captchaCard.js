@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · captcha cards. Simple on purpose: readable for people, annoying for scripts.
 // Returns { code, buffer } where buffer is a PNG.
 

@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // module : boost
 // paw — boost message: thank people who boost the server.
 // Same panel as welcome and farewell (see services/greeter.js).

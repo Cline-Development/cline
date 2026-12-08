@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — jail. A "Jailed" role that can only see one channel; members keep their old roles safely
 // stored and get them back when released (by hand or when the timer ends).
 // setup / sync / reset      per-server setup

@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · profile edit. The profile editor: Edit Profile (a form), Banner (upload a picture straight from your
 // device in a form), a theme menu and Reset. The preview redraws after every change. Saved as you go.
 

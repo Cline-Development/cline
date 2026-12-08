@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — noprefix (nop)
 // Owner command: let trusted users run commands without the prefix.
 // noprefix add <@user/ID> <plan>     plans: 1d · 1m (30 days) · 1y (365 days) · permanent

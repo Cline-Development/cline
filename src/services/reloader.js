@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · hot reloader
 // Re-reads source files while the bot is running.
 // - command files (modules/interactions, modules/text, modules/dual) are re-registered

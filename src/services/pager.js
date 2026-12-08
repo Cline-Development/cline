@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · a small paged container. render(at) returns a ContainerBuilder without the navigation row.
 // total      number of pages, or a function returning it (when pages load later)
 // extra      (at) => extra buttons (link buttons work)

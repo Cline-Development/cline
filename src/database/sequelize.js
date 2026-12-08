@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const { Sequelize } = require('sequelize');
 const config = require('../settings/index.js');

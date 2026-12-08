@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Premium — one row per server that has (or had) premium.
 // source: 'trial' (the free 3-day trial) or 'grant' (given by the bot owner)
 // expiresAt: null = never expires. After a lapse the row stays, so a trial can't be started twice.

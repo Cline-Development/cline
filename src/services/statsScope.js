@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — which channels count towards public server stats.
 // A channel counts only if @everyone can see it (threads follow their parent;
 // private threads never count). Hidden / staff channels stay out of the numbers.

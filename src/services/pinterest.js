@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · Pinterest client. Uses the same public JSON endpoints the website uses, so no key is needed.
 // If Pinterest blocks your host, set PINTEREST_COOKIE in .env (the value of a _pinterest_sess cookie).
 

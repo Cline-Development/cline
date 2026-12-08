@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // @namespace: database/models/Todo.js
 // @type: Database Model
 // @assistant chaa & graa

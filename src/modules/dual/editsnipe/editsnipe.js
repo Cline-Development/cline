@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — editsnipe (hybrid), with subcommands.
 // ,editsnipe                 every saved one, paged
 // ,editsnipe latest          just the newest

@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · process restart
 // perform(client, info)  closes Discord + the database and brings the bot back up.
 // announce(client)       runs once after start-up and turns the "Rebooting" message into "Back online".
@@ -27,8 +27,14 @@ async function perform(client, info = {}) {
     try { fs.writeFileSync(STATE, JSON.stringify({ ...info, at: Date.now() })); } catch { /* the reply just won't be edited */ }
 
     await sleep(400);
+    try { await require('../events/jailEvents').stop?.(); } catch (_) {}
+    try { await require('../events/verifyEvents').stop?.(); } catch (_) {}
+    try { await require('../events/socialFeedEvents').stop?.(); } catch (_) {}
+    try { require('./ticketAutomation').stop?.(); } catch (_) {}
+    try { require('./presence').stopRotation?.(); } catch (_) {}
     try { client.destroy(); } catch { /* already down */ }
     try { await require('../database/schemas').sequelize.close(); } catch { /* not connected */ }
+    try { await require('../database/pg').closePool?.(); } catch { /* not connected */ }
 
     if (mode() === 'spawn') {
         const child = spawn(process.argv[0], [...process.execArgv, ...process.argv.slice(1)], {

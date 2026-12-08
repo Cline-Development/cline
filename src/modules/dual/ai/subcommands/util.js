@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Text of the message the user replied to (prefix commands only).
 
 async function repliedMessage(ctx) {

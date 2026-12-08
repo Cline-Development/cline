@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // @namespace: database/models/AFK.js
 // @type: Database Model
 // @assistant chaa & graa

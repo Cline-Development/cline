@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — Automod control panel (same live-panel pattern as Antinuke).
 
 const ui = require('./ui');

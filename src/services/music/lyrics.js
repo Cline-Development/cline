@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · music · lyrics lookup: lrclib -> lyrics.ovh -> Genius (optional)
 
 const config = require('../../settings');

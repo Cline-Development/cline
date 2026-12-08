@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Family system — per-user switches for receiving marriage proposals / adoption offers.
 
 const { DataTypes } = require('sequelize');

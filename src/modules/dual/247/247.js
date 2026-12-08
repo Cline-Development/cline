@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · music · 24/7
 // 247 enable     stay in your current voice channel around the clock   (Manage Server)
 // 247 disable    let the bot leave again                               (Manage Server)

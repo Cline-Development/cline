@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // module : giveawayUtils
 
 const { Op } = require('sequelize');

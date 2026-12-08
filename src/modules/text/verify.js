@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · ,verify — captcha verification
 // verify setup            the configuration panel
 // verify enable|disable   switch it on or off

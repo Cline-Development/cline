@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Member warnings (used by warn, warnings, delwarn, clearwarns)
 
 const { DataTypes } = require('sequelize');

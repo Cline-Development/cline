@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — Discohook JSON → a message the bot can send.
 // Discohook gives three shapes of JSON:
 // • one message      { content, embeds, components, flags, ... }       (JSON Data Editor)

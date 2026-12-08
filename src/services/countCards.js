@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — minimal count cards (membercount / boostcount).
 // One big number, one caption, one line of detail. Shared by the prefix
 // commands (mc, bc) and the slash subcommands so they always look the same.

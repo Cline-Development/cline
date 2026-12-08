@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — AI helpers for Antinuke (AI Guard) and Automod (AI Moderation).
 // Everything here degrades quietly: no API key, rate limit or a bad reply all
 // return `null`, and the caller simply falls back to the normal rule engine.

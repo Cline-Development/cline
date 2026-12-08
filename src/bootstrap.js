@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const { Client, GatewayIntentBits, Partials, Collection, REST, Routes } = require('discord.js');
 require('./services/noAccent');          // containers stay clean: no accent colour
@@ -26,7 +26,7 @@ process.emitWarning = (warning, ...args) => {
 };
 
 process.on('unhandledRejection', (error) => {
-  printError(`Unhandled rejection: ${error?.message ?? String(error)}`);
+  printError(`Unhandled rejection: ${error?.stack ?? error?.message ?? String(error)}`);
 });
 
 process.on('uncaughtException', (error) => {
@@ -71,6 +71,8 @@ process.on('uncaughtException', (error) => {
   });
 
   branding.attach(client);
+  // 14+ independent modules register clientReady listeners; raise cap from default 10 to 20.
+  client.setMaxListeners(20);
 
   client.commands = new Collection();
 
@@ -242,10 +244,23 @@ process.on('uncaughtException', (error) => {
     fs.writeFileSync(COMMAND_HASH_FILE, currentHash, 'utf8');
   }
 
+  let shuttingDown = false;
   async function gracefulShutdown(signal) {
+    if (shuttingDown) return;
+    shuttingDown = true;
     console.log(`\n${colors.YELLOW}⚠${colors.RESET}  Received ${signal}, shutting down gracefully...`);
+    try { await require('./events/jailEvents').stop?.(); } catch (_) {}
+    try { require('./events/verifyEvents').stop?.(); } catch (_) {}
+    try { require('./events/socialFeedEvents').stop?.(); } catch (_) {}
+    try { require('./services/ticketAutomation').stop?.(); } catch (_) {}
+    try { require('./services/presence').stopRotation?.(); } catch (_) {}
     client.destroy();
-    try { await models.sequelize.close(); } catch (_) {}
+    try { await models.sequelize.close(); } catch (err) {
+      printError(`Sequelize close error: ${err?.message ?? String(err)}`);
+    }
+    try { await require('./database/pg').closePool?.(); } catch (err) {
+      printError(`PostgreSQL pool close error: ${err?.message ?? String(err)}`);
+    }
     process.exit(0);
   }
 

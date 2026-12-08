@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — images uploaded for a ticket panel (banner, thumbnail). Stored here because Discord upload links expire.
 
 const { DataTypes } = require('sequelize');

@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const ui = require('../../../../services/ui');
 const { runImage } = require('../../../../services/aiCard');

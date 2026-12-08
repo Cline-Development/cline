@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // module : help
 
 const { SlashCommandBuilder } = require('discord.js');

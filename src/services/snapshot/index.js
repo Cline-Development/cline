@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Snapshot — storage, slots and who may use it.
 
 const zlib = require('zlib');

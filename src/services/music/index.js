@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · music
 // require('./services/music').init(client)   // before login
 // require('./services/music').start(client)  // once the client is ready
@@ -84,7 +84,7 @@ function start(client) {
     try {
         // load the 24/7 channels first, so they are rejoined as soon as a lavalink node connects
         require('./stay').load().catch((e) => printError(`24/7 list failed to load: ${e.message}`)).finally(() => client.poru?.init(client));
-        printSuccess(`Music system ready (${client.poru.nodes.size} lavalink node${client.poru.nodes.size === 1 ? '' : 's'})`);
+        printInfo('Music system initialized — waiting for Lavalink node connection(s)...');
     } catch (e) {
         printError(`Music system failed to start: ${e.message}`);
         client.poru = null;

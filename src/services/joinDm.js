@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · join DM. A message (text, saved embed or saved container) sent to every new member,
 // with a link button that names the server it came from.
 

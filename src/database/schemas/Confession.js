@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Confessions: every submitted confession. The author is kept only so moderators can ban them without ever seeing who it is.
 
 const { DataTypes } = require('sequelize');

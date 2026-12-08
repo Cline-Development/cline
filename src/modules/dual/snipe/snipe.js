@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — snipe (hybrid), with subcommands.
 // ,snipe                 every saved one, paged
 // ,snipe latest          just the newest

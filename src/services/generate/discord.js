@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — fake Discord screenshots, drawn with canvas (no AI, no template files).
 // message · reply · convo · quote · profile · minimized profile · apply · account switcher
 // Every renderer takes plain data (names, colours, image URLs) and returns a PNG buffer.

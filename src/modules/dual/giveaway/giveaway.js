@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // module : giveaway
 
 const { SlashCommandBuilder } = require('discord.js');

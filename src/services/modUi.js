@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — moderation reply helpers (compact result card + author-only undo)
 
 const { MessageFlags } = require('discord.js');

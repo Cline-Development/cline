@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — shared UI kit for the Antinuke and Automod panels.
 // Uses the newer Discord components:
 // • Section rows with a button accessory  → toggle switches

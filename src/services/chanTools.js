@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — channel tools: lock, unlock, hide, unhide, lockthread, unlockthread,
 // hidethread, unhidethread, clone, nuke.  One spec table, one `define()`.
 // Design notes (these are the fixes over the old lock/hide behaviour):

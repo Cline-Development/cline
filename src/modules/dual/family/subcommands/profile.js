@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const viewer = require('../../../../services/family/viewer');
 

@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — snipe and editsnipe views (shared by both commands).
 // latest · list · user · channel · files · number · clear
 

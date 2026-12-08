@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // module : newsBrowser
 // paw — news browser. One message: the story (headline, summary, picture),
 // a headline picker, a topic switcher and a few buttons. Used by /news and

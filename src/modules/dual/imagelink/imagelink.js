@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — ,imagelink  ·  /imagelink
 // Turns an uploaded image into a permanent link (Discord's own attachment links expire after a day).
 // The image is re-hosted on catbox.moe; if that fails the Discord link is returned with a warning.

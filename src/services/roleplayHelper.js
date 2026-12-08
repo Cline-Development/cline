@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // @file roleplayHelper.js
 // paw — roleplay engine. GIFs come from https://github.com/itsfizys/gifcdn
 // (70 categories). Every action is one row in `roleplayActions`; the hybrid

@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const { pool, getOne, getAll, run } = require('./pg');
 const { GuildConfig } = require('./schemas');

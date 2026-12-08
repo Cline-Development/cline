@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — membercount (mc, members)
 // Minimal card: the total as a heading, humans and bots underneath.
 

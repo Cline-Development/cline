@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Sending saved containers: /container send, the builder's Send button, {container:name} in welcome/farewell.
 
 const { PermissionFlagsBits, MessageFlags } = require('discord.js');

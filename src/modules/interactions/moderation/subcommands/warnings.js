@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // /moderation warnings
 
 const { PermissionFlagsBits, MessageFlags } = require('discord.js');

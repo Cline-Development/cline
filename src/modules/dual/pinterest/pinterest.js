@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · ,pinterest  ·  /pinterest
 // search <query>        browse pins
 // random <query>        one random pin

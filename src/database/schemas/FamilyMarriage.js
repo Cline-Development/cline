@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Family system — one row per marriage (a user can only be in one).
 
 const { DataTypes } = require('sequelize');

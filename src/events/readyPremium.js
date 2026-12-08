@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Premium — every few minutes, tell server owners whose premium (or trial) has run out.
 
 const { Events, MessageFlags } = require('discord.js');

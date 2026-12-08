@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // @file test-i18n.js
 // npm run test:i18n — checks the language engine without a database or Discord connection.
 

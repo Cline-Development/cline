@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — sends the boost message for every boost the server announces (including repeat boosts).
 // Needs the server's "boost" system messages switched on; boostUpdateEvent.js covers the first boost without them.
 

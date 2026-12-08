@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · new-post alerts for YouTube, Reddit, Instagram, TikTok and X. Checks every minute which platforms are due.
 
 const { PermissionFlagsBits, MessageFlags, Events, MediaGalleryBuilder, MediaGalleryItemBuilder } = require('discord.js');
@@ -75,11 +75,51 @@ async function tick(client) {
   } finally { busy = false; }
 }
 
+let bootTimer = null;
+let pollTimer = null;
+let inFlightTick = null;
+let stopped = false;
+let boundClient = null;
+let readyHandler = null;
+
+async function stop() {
+  stopped = true;
+  if (bootTimer) { clearTimeout(bootTimer); bootTimer = null; }
+  if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
+  if (boundClient && readyHandler) {
+    boundClient.off(Events.ClientReady, readyHandler);
+    boundClient = null;
+    readyHandler = null;
+  }
+  if (inFlightTick) {
+    try { await inFlightTick; } catch (e) {
+      console.error('[feeds] tick during shutdown:', e?.message ?? String(e));
+    }
+  }
+}
+
 module.exports = {
   name: 'socialFeedEvents',
   tick,
-  init(client) {
-    const start = () => { setTimeout(() => tick(client), 45_000); setInterval(() => tick(client), 60_000).unref?.(); };
-    if (client.isReady?.()) start(); else client.once(Events.ClientReady, start);
+  stop,
+  async init(client) {
+    await stop();
+    stopped = false;
+    boundClient = client;
+    const runTick = () => {
+      if (stopped || client?.destroyed) return Promise.resolve();
+      if (inFlightTick) return inFlightTick;
+      inFlightTick = tick(client).finally(() => { inFlightTick = null; });
+      return inFlightTick;
+    };
+    readyHandler = () => {
+      if (stopped) return;
+      if (bootTimer) clearTimeout(bootTimer);
+      if (pollTimer) clearInterval(pollTimer);
+      bootTimer = setTimeout(() => { if (!stopped) runTick(); }, 45_000);
+      pollTimer = setInterval(() => { if (!stopped) runTick(); }, 60_000);
+      pollTimer.unref?.();
+    };
+    if (client.isReady?.()) readyHandler(); else client.once(Events.ClientReady, readyHandler);
   },
 };

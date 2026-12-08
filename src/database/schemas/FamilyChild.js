@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Family system — one row per child. A child has one parent and an optional co-parent.
 
 const { DataTypes } = require('sequelize');

@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const { DataTypes } = require('sequelize');
 const sequelize = require('../sequelize');

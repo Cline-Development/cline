@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // module : giveawayUI
 // shared embed / button builders for every giveaway surface
 

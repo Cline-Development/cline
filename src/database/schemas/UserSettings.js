@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — per-user settings (help style, time zone, AFK behaviour, privacy, Last.fm). One row per Discord user, shared by every server.
 
 const { DataTypes } = require('sequelize');

@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · economy: coinflip
 
 module.exports = require('../../../services/economy/commands').build('coinflip');

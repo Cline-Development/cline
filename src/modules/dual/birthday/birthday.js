@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · birthday. Members save their birthday; admins turn announcements on with `birthday enable`.
 // birthday set 14 mar [2005] · view [user] · remove · upcoming
 // admins: enable [#channel] · disable · channel #x · message <text|reset> · ping on|off · timezone +5:30 · test · settings

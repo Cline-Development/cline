@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — "No command named x was found. Did you mean ,y?" for unknown prefix commands.
 
 const MessageFlags_V2 = 1 << 15;

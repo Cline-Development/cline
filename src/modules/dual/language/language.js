@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — /language (alias: lang)
 // A small container with one dropdown. The choice is saved per USER, so it
 // follows the person into every server and DM and never touches anyone else's

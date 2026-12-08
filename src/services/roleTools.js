@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — shared helpers for the role commands (buttonrole, massrole, roleicon)
 // Every message these commands send uses NO_PING so a role (or user) mention
 // inside a container is displayed but never notifies anyone.

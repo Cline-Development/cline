@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · casino games: blackjack, roulette and dice. Built on the economy helpers in commands.js.
 // Blackjack look: one card per emoji with an arrow between them (white card emojis from media/emoji-pack),
 // "You" on top, the dealer under it, and a balance / bet / streak line at the bottom.

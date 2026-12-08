@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // module : embedVars
 // Embed variables: short {tags} that get replaced when an embed is shown.
 // {user} {user.name} {server} {server.members} ...

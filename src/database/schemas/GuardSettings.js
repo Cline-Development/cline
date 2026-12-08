@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — extra security settings (AI guard / AI moderation) stored as JSON per
 // guild and scope. A new table, so existing databases need no migration.
 

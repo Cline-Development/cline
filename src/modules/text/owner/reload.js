@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // reload <file …>   reload one or more files by name   (reload play, reload services/ui users)
 // reload all        reload every file
 // reload locales    refresh the language files   ·   reload emojis   refresh emojis.json

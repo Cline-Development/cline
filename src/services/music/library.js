@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · music · personal library helpers (playlists + favorites)
 // shared by the `playlist` and `favorite` commands.
 

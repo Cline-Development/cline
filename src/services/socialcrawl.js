@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · SocialCrawl client (socialcrawl.dev). One key, many platforms, one response shape.
 // GET https://www.socialcrawl.dev/v1/<platform>/<resource>  with header x-api-key
 // Profiles come back as data.author, posts as a Post object, lists as items[] + pagination.

@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · economy: stocks
 
 module.exports = require('../../../services/economy/commands').build('stocks');

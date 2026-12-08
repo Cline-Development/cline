@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · new-post alerts. One adapter per platform:
 // resolve(arg) → { key, name, url, avatar }   find the account and its stable id
 // fetch(key)   → [{ id, title, text, url, thumb, at, author }]  newest first

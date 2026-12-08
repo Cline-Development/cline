@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Family — rules + persistence. Every function returns { ok: true, ... } or { ok: false, reason, ... }.
 // Storage goes through `store` so tests can swap in an in-memory version.
 

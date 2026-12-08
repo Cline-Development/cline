@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · small formatting helpers shared by the ip / domain / lookup commands.
 
 const ui = require('./ui');

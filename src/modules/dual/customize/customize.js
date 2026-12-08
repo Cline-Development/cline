@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — /customize (alias: custom)
 // Server administrators change how I look in ONE server: name, avatar, banner, bio and name style.
 // Six buttons, and every one opens a modal (avatar and banner take a real image upload).

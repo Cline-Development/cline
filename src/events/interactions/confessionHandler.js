@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · confession buttons: cf:up:<id> and cf:down:<id> (votes), cf:ok|no|ban:<id> (review). Logic is in services/confessions.js.
 
 const { MessageFlags } = require('discord.js');

@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Premium — extra welcome channels. Each has its own message (text, {embed:name} or {container:name})
 // and its own auto-delete. The main channel set up with `welcome` keeps working for everyone.
 

@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // @file misc.js
 
 const { SlashCommandBuilder } = require('discord.js');

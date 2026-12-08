@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const Giveaway = require('../../../../database/schemas/Giveaway');
 const { endGiveaway } = require('../../../../services/giveawayUtils');

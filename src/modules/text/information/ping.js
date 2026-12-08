@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const { MessageFlags } = require('discord.js');
 const { buildPingContainer } = require('../../../services/pingCard');

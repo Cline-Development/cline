@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const { AuditLogEvent, PermissionFlagsBits } = require('discord.js');
 const { AntinukeConfig, AntinukeWhitelist, GuardSettings } = require('../../database/schemas');

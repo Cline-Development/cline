@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · lockdown. Stops @everyone from talking in every channel (or lets them back in).
 // Each channel remembers the @everyone overwrite it had, so unlocking puts everything back exactly.
 // start / end         the actions (also used by antiraid)

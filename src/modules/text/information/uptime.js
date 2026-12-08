@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // module : uptime
 
 const i18n = require('../../../localization');

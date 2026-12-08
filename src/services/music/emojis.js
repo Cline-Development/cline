@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · music · emoji resolver
 // Every music icon is read from services/emojiMap under `music_<name>` (page arrows, tick, cross and bin use the
 // shared ones). A missing key resolves to an empty string, so no extra emoji is ever invented.

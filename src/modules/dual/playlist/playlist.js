@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · music · playlist
 // /playlist create|save|load|append|list|delete|rename|share|import|add|remove|tracks
 // ,playlist <sub> <name> [| extra]

@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // @file LoggingConfig.js
 
 const { DataTypes } = require('sequelize');

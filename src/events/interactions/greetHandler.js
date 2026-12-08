@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Interaction handler for the welcome / farewell / boost panels.
 // greet:<action>:<kind>   kind = welcome | farewell | boost
 

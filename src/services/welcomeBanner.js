@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw — generated banner images ("you're the 194th member") for welcome, embeds and containers.
 // Users just write a variable such as {banner} or {banner.red} as an image link; the bot draws the
 // picture at send time and attaches it.

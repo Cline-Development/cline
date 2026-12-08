@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const { MessageFlags, MediaGalleryBuilder, MediaGalleryItemBuilder } = require('discord.js');
 const ui = require('../../../../services/ui');

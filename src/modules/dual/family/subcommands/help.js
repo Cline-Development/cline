@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const { note, panel, COLOR } = require('../../../../services/family/views');
 

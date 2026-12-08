@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · ,threads  ·  /threads   (data from SocialCrawl)
 
 const sc = require('../../../services/socialcrawl');

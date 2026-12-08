@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · rank card. Avatar, level and rank on the right, a plain progress bar, and three small stats.
 // The accent colour is the one the member picked for their profile card.
 

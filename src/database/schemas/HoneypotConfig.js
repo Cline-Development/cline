@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Honeypot — one trap channel per server.
 
 const { DataTypes } = require('sequelize');

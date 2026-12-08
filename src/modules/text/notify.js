@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · ,notify  — new-post alerts for this server
 // notify <platform> add <account> [#channel] [@role]
 // notify <platform> remove <account>

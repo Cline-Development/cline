@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · birthday helpers: reading dates, working out the next one, and the announcement embed.
 
 const ui = require('./ui');

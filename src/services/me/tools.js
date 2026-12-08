@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · small personal tools. They need no server, so they work in DMs and anywhere else.
 // Each one is a prefix command: modules/text/me/<name>.js calls build('<name>').
 

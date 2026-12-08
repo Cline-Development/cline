@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // Bump reminder: per-server settings and the time the next bump is due.
 
 const { DataTypes } = require('sequelize');

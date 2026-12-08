@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const config = require('../settings');
 const emojis = require('../services/emojiMap');

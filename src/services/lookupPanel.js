@@ -1,4 +1,4 @@
-// Developed by Cosmin
+﻿// Developed by LivingYuji
 // paw · the lookup panel: browse the usernames and vanity codes the bot has seen released.
 // Tabs, search, length / character filters, sort and match mode, paged 10 at a time.
 

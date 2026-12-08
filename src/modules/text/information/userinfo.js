@@ -1,4 +1,4 @@
-﻿// Developed by Cosmin
+﻿// Developed by LivingYuji
 
 const { sendUserInfo } = require('../../../services/infoEmbeds');
 const i18n = require('../../../localization');
